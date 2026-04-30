@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.2.2
+_src_path: git@github.com:datalab-org/datalab-app-plugin-template
+author_email: peter.kraus@tu-berlin.de
+author_fullname: Peter Kraus
+copyright_date: '2026'
+copyright_holder: Peter Kraus
+copyright_holder_email: peter.kraus@tu-berlin.de
+package_name: datalab_app_plugin_tubgeneric
+project_name: datalab-app-plugin-tubgeneric
+repository_name: datalab-app-plugin-tubgeneric
+repository_namespace: concat-lab
+short_description: A generic tub for TU Berlin files.
+

@@ -1,0 +1,6 @@
+"""A generic tub for TU Berlin files."""
+
+from ._version import __version__
+from .blocks import ExampleDataBlock
+
+__all__ = ("__version__", "ExampleDataBlock")
